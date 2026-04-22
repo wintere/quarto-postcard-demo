@@ -1,0 +1,48 @@
+---
+title: "About Me"
+about:
+  template: jolla
+  image: images/squirrels.jpg
+---
+
+This is a sample Quarto website, built in Quarto, written in Markdown, and deployed on GitHub Pages.
+
+## Education
+
+Use Markdown to write page content in Quarto!
+
+## Embedding R in Quarto
+
+You can embed R plots and visualizations built on your favorite datasets in Quarto.
+Simply adjust the code below.
+
+Make sure `echo` is set to `FALSE` so that the typical messages and warnings printed to the console
+don't make it into your published webpage.
+
+I was born in Nashville, Tennessee, so I am using the 2024 population per census tract 
+estimates from Tidycensus for my example visualization.
+
+```{r}
+#| message: false
+#| warning: false
+#| echo: false
+
+library(tidycensus)
+library(ggplot2)
+library(sf)
+options(tigris_use_cache = TRUE)
+
+df <- suppressMessages(get_acs(variables = "B01003_001",  # Population per census tract
+              geography = "tract",
+              state = "Tennessee",
+              county = "Davidson",
+              year = 2024,
+              geometry = TRUE,
+              cache= TRUE))
+
+
+ggplot(data = df) + 
+   geom_sf(aes(fill = estimate)) +
+   scale_fill_viridis_c("Population Per Census Tract", option="A") + 
+   theme_void()
+```

@@ -1,0 +1,23 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "About Me",
+    "section": "",
+    "text": "This is a sample Quarto website, built in Quarto, written in Markdown, and deployed on GitHub Pages."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "About Me",
+    "section": "Education",
+    "text": "Education\nUse Markdown to write page content in Quarto!"
+  },
+  {
+    "objectID": "index.html#embedding-r-in-quarto",
+    "href": "index.html#embedding-r-in-quarto",
+    "title": "About Me",
+    "section": "Embedding R in Quarto",
+    "text": "Embedding R in Quarto\nYou can embed R plots and visualizations built on your favorite datasets in Quarto. Simply adjust the code below.\nMake sure echo is set to FALSE so that the typical messages and warnings printed to the console don’t make it into your published webpage.\nI was born in Nashville, Tennessee, so I am using the 2024 population per census tract estimates from Tidycensus for my example visualization."
+  }
+]
