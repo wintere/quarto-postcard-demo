@@ -1,8 +1,8 @@
 ---
 title: "About Me"
 about:
-  template: jolla
-  image: images/squirrels.jpg
+  template: trestles
+  image: images/monk.jpg
 ---
 
 This is a sample Quarto website, built in Quarto, written in Markdown, and deployed on GitHub Pages.
